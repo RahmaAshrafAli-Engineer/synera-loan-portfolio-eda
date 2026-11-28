@@ -255,4 +255,4 @@ My other SYNERA repositories (customer and financial-profile analysis, transacti
 ### Contact
 **Rahma Ashraf Ali Faragallah**  
 
-[LinkedIn]([https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/rahma-faragallah-22b132321/)) | [GitHub](https://github.com/YOUR-USERNAME)
+[LinkedIn]([https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/rahma-faragallah-22b132321/)) | [GitHub]([https://github.com/YOUR-USERNAME](https://github.com/RahmaAshrafAli-Engineer))
